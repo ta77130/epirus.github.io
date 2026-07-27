@@ -1,12 +1,12 @@
 name: build and deploy workflow
 on:
   push:
-    branches: [ master ]
+    branches: [master]
   pull_request:
-    branches: [ master ]
+    branches: [master]
 jobs:
   Build-Deploy:
-    runs-on: ubuntu-18.04
+    runs-on: tenki-standard-medium-4c-8g
     steps:
       - name: 'Set up Node.js'
         uses: actions/setup-node@v1
